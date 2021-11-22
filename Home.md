@@ -1,5 +1,5 @@
 **Welcome to the Ramone wiki!**
-
+How to run the 
 
 **How to run libSocketCan module:**
 ~/projects/groupProject/Ramone/TestCluster/ICSim-master$ and run setup_vcan.sh
@@ -9,4 +9,7 @@ g++ main.cpp src/emulator.cpp ../libSocketCan/src/socketcan.cpp -lpthread
 
 **How to run InputHandler module:**
 g++ main.cpp src/InputHandler.cpp ../libSocketCan/src/socketcan.cpp -Linclude -L../libSocketCan/include -lncurses  && ./a.out
+
+
+
 
