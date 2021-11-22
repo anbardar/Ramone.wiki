@@ -1,6 +1,7 @@
-# # **Welcome to the Ramone wiki!**
+**Welcome to the Ramone wiki!**
 
-How to run libSocketCan module:
+
+**How to run libSocketCan module:**
 ~/projects/groupProject/Ramone/TestCluster/ICSim-master$ and run setup_vcan.sh
 
 **How to build Emulator module:**
